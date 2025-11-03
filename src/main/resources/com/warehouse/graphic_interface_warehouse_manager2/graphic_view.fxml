@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.warehouse.graphic_interface_warehouse_manager2.GraphicGUI"
+      spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+    <Label text="Interfaz gráfica - Warehouse" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    <TableView fx:id="tableItems" prefWidth="300">
+        <columns>
+            <TableColumn fx:id="colName" text="Producto" prefWidth="150"/>
+            <TableColumn fx:id="colQty" text="Cantidad" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="txtName" promptText="Nombre producto"/>
+        <TextField fx:id="txtQty" promptText="Cantidad"/>
+        <Button text="Añadir" onAction="#onAddItem"/>
+    </HBox>
+
+    <Button text="Generar aleatorios" onAction="#onRandomize"/>
+</VBox>
